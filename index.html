@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JVD Films | Premium Cinematic Production & VFX Studio</title>
+  <meta name="description" content="JVD Films is an award-winning production house specializing in luxury film production, high-end VFX, cutting-edge animation, and premium post-production. Crafting stories beyond the frame.">
+  
+  <!-- SEO Open Graph -->
+  <meta property="og:title" content="JVD Films | Premium Cinematic Production & VFX Studio">
+  <meta property="og:description" content="Award-winning film production, VFX, animation, and post-production house.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.jvdfilms.com/">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <!-- Custom Cinematic Cursor -->
+  <div id="custom-cursor" class="custom-cursor">
+    <div class="cursor-dot"></div>
+    <div class="cursor-circle"></div>
+    <span class="cursor-text"></span>
+  </div>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-bg"></div>
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <span class="logo-text">JVD FILMS</span>
+      </div>
+      <div class="preloader-progress">
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        <div class="progress-info">
+          <span class="progress-label">INITIALIZING SHOWREEL</span>
+          <span id="progress-number" class="progress-number">00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Audio Toggle Element (Implicit Ambient Track) -->
+  <audio id="ambient-sound" loop src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav"></audio>
+
+  <!-- Transparent Header Navigation -->
+  <header id="main-header" class="main-header">
+    <a href="#" class="header-logo" id="header-logo-link">JVD FILMS</a>
+    <nav class="nav-links" id="main-nav-links">
+      <a href="#selected-work" class="nav-link">WORK</a>
+      <a href="#services" class="nav-link">STUDIO</a>
+    </nav>
+    <div class="header-actions">
+      <button class="menu-trigger-text" id="menu-trigger-btn" aria-label="Toggle menu">MENU</button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Navigation Overlay -->
+  <div id="menu-overlay" class="menu-overlay">
+    <div class="menu-overlay-container">
+      <!-- Left Metadata Column -->
+      <div class="menu-meta-col">
+        <div class="menu-meta-block">
+          <span class="meta-label">STUDIOS</span>
+          <p class="meta-value">Los Angeles &bull; Vancouver &bull; Mumbai</p>
+        </div>
+        <div class="menu-meta-block">
+          <span class="meta-label">INQUIRIES</span>
+          <p class="meta-value"><a href="mailto:create@jvdfilms.com" class="hover-underline">create@jvdfilms.com</a></p>
+        </div>
+        <div class="menu-meta-block">
+          <span class="meta-label">FOLLOW</span>
+          <div class="menu-socials">
+            <a href="#" class="hover-underline">Vimeo</a>
+            <a href="#" class="hover-underline">Instagram</a>
+            <a href="#" class="hover-underline">LinkedIn</a>
+          </div>
+        </div>
+        <div class="menu-meta-block sound-block">
+          <span class="meta-label">SOUND</span>
+          <button id="sound-toggle" class="sound-toggle-menu" aria-label="Toggle ambient showreel audio">
+            <span class="sound-icon">
+              <span></span><span></span><span></span><span></span>
+            </span>
+            <span class="sound-text">MUTE</span>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Right Links Column -->
+      <div class="menu-links-col">
+        <nav class="menu-overlay-links">
+          <a href="#selected-work" class="menu-overlay-link">WORK</a>
+          <a href="#featured-project" class="menu-overlay-link">FEATURED</a>
+          <a href="#services" class="menu-overlay-link">SERVICES</a>
+          <a href="#about-statement" class="menu-overlay-link">PHILOSOPHY</a>
+          <a href="#contact" class="menu-overlay-link">CONTACT</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page Main Wrapper -->
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- SECTION 1: HERO -->
+      <section id="hero" class="hero-section">
+        <div class="hero-video-container">
+          <!-- Main Hero video (lightweight 3.6MB file for fast LCP) -->
+          <video id="hero-video" class="hero-bg-video" autoplay loop muted playsinline>
+            <source src="/videos/15520317_1920_1080_25fps.mp4" type="video/mp4">
+          </video>
+          <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-container">
+          <div class="hero-text-content">
+            <h1 class="hero-title">
+              <span class="title-line">WE BUILD WORLDS</span>
+              <span class="title-line accent-text">FRAME BY FRAME.</span>
+            </h1>
+            <p class="hero-subtitle">JVD FILMS &bull; PORTFOLIO REEL</p>
+          </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+          <span class="scroll-text">SCROLL TO EXPERIENCE</span>
+          <div class="scroll-line">
+            <div class="scroll-fill"></div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 2: SELECTED WORK -->
+      <section id="selected-work" class="selected-work-section">
+        <div class="section-header">
+          <span class="section-label">CURATED PORTFOLIO</span>
+          <h2 class="section-title text-reveal">SELECTED WORK</h2>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Item 1: Broadcast Campaign -->
+          <div class="portfolio-card cursor-play" data-video="/videos/14204958_3840_2160_25fps.mp4">
+            <div class="card-media">
+              <div class="media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1925&auto=format&fit=crop');"></div>
+              <video class="card-video" loop muted playsinline preload="none"></video>
+              <div class="media-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">BROADCAST CAMPAIGN</span>
+              <h3 class="card-title">Chronicles of Light</h3>
+            </div>
+          </div>
+
+          <!-- Item 2: OTT VFX Showcase -->
+          <div class="portfolio-card cursor-play" data-video="/videos/8089527-uhd_4096_2160_25fps.mp4">
+            <div class="card-media">
+              <div class="media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1974&auto=format&fit=crop');"></div>
+              <video class="card-video" loop muted playsinline preload="none"></video>
+              <div class="media-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">OTT VFX SHOWCASE</span>
+              <h3 class="card-title">Nebula Protocol</h3>
+            </div>
+          </div>
+
+          <!-- Item 3: Commercial Production -->
+          <div class="portfolio-card cursor-play" data-video="/videos/8089118-uhd_4096_2160_25fps.mp4">
+            <div class="card-media">
+              <div class="media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=2070&auto=format&fit=crop');"></div>
+              <video class="card-video" loop muted playsinline preload="none"></video>
+              <div class="media-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">COMMERCIAL PRODUCTION</span>
+              <h3 class="card-title">Horizon 2027</h3>
+            </div>
+          </div>
+
+          <!-- Item 4: Animation Reel -->
+          <div class="portfolio-card cursor-play" data-video="/videos/8089229-uhd_4096_2160_25fps.mp4">
+            <div class="card-media">
+              <div class="media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop');"></div>
+              <video class="card-video" loop muted playsinline preload="none"></video>
+              <div class="media-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">ANIMATION REEL</span>
+              <h3 class="card-title">Synthetic Dreamscapes</h3>
+            </div>
+          </div>
+
+          <!-- Item 5: Corporate Story -->
+          <div class="portfolio-card cursor-play" data-video="/videos/12793283_3840_2160_30fps.mp4">
+            <div class="card-media">
+              <div class="media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=2059&auto=format&fit=crop');"></div>
+              <video class="card-video" loop muted playsinline preload="none"></video>
+              <div class="media-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">CORPORATE STORY</span>
+              <h3 class="card-title">The Blueprint</h3>
+            </div>
+          </div>
+
+          <!-- Item 6: Brand Film -->
+          <!-- We reuse another file to represent the 6th brand film project -->
+          <div class="portfolio-card cursor-play" data-video="/videos/8089527-uhd_4096_2160_25fps.mp4">
+            <div class="card-media">
+              <div class="media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2070&auto=format&fit=crop');"></div>
+              <video class="card-video" loop muted playsinline preload="none"></video>
+              <div class="media-overlay"></div>
+            </div>
+            <div class="card-info">
+              <span class="card-category">BRAND FILM</span>
+              <h3 class="card-title">Echoes of Silence</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 3: STATEMENT SECTION -->
+      <section id="about-statement" class="statement-section">
+        <div class="statement-bg-container">
+          <div class="statement-bg-image" style="background-image: url('https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=2147&auto=format&fit=crop');"></div>
+          <div class="statement-overlay"></div>
+        </div>
+        
+        <div class="statement-container">
+          <h2 class="statement-text-large">
+            <span>EVERY FRAME</span>
+            <span class="accent-text">TELLS A STORY.</span>
+          </h2>
+          <p class="statement-text-muted">
+            We merge cutting-edge technology with pure, unadulterated cinematic artistry. From pre-visualization to final render, JVD Films crafts experiences that transcend the traditional screen boundaries.
+          </p>
+        </div>
+      </section>
+
+
+      <!-- SECTION 4: FEATURED PROJECT -->
+      <section id="featured-project" class="featured-project-section">
+        <div class="section-header">
+          <span class="section-label">CASE STUDY SPOTLIGHT</span>
+          <h2 class="section-title text-reveal">FEATURED PROJECT</h2>
+        </div>
+
+        <div class="featured-project-wrapper">
+          <div class="featured-media-container cursor-view" data-video="/videos/8089229-uhd_4096_2160_25fps.mp4">
+            <div class="featured-media-placeholder" style="background-image: url('https://images.unsplash.com/photo-1460881680858-30d872d5b530?q=80&w=2076&auto=format&fit=crop');"></div>
+            <video id="featured-video" class="featured-video-element" loop muted playsinline></video>
+            <div class="featured-media-overlay"></div>
+          </div>
+          
+          <div class="featured-info-grid">
+            <div class="featured-brand">
+              <span class="featured-tag">OTT ORIGINAL WORK</span>
+              <h3 class="featured-heading">Aethelgard: The VFX Odyssey</h3>
+            </div>
+            <div class="featured-description">
+              <p>For Netflix's critically acclaimed sci-fi saga, JVD Films built over 240 visual effects shots. We designed complete computer-generated environments, high-fidelity creature animations, and hyper-realistic physics simulations that blended seamlessly with live-action plates.</p>
+              <a href="#contact" class="cta-button primary-cta featured-cta">
+                <span>VIEW CASE STUDY</span>
+                <span class="btn-ripple"></span>
+              </a>
+            </div>
+            <div class="featured-details">
+              <div class="detail-block">
+                <span class="detail-label">DIRECTOR</span>
+                <span class="detail-val">Marcus Vance</span>
+              </div>
+              <div class="detail-block">
+                <span class="detail-label">SERVICES</span>
+                <span class="detail-val">VFX, Environment Build, CG Asset Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 5: SERVICES -->
+      <section id="services" class="services-section">
+        <div class="section-header">
+          <span class="section-label">OUR EXPERTISE</span>
+          <h2 class="section-title text-reveal">SERVICES</h2>
+        </div>
+
+        <div class="services-list-container">
+          <!-- Service 1 -->
+          <div class="service-item" data-image="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1000&auto=format&fit=crop">
+            <div class="service-index">01</div>
+            <h3 class="service-name">Film Production</h3>
+            <p class="service-desc">Complete cinematic production from scripting, storyboarding, directing, to cinematography and production design.</p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-item" data-image="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1000&auto=format&fit=crop">
+            <div class="service-index">02</div>
+            <h3 class="service-name">Visual Effects</h3>
+            <p class="service-desc">Hollywood-standard photo-real compositing, CGI environments, fluid simulations, and digital set extensions.</p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-item" data-image="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop">
+            <div class="service-index">03</div>
+            <h3 class="service-name">Animation</h3>
+            <p class="service-desc">Sophisticated 3D character animation, high-end motion graphics, title sequences, and kinetic typography design.</p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-item" data-image="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1000&auto=format&fit=crop">
+            <div class="service-index">04</div>
+            <h3 class="service-name">Post Production</h3>
+            <p class="service-desc">Precision offline editing, cinematic DaVinci color grading, immersive Dolby Atmos sound design, and mastering.</p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-item" data-image="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=1000&auto=format&fit=crop">
+            <div class="service-index">05</div>
+            <h3 class="service-name">Broadcast Content</h3>
+            <p class="service-desc">High-production broadcast commercials, brand films, promos, dynamic OTT platform trailers, and digital content.</p>
+            <div class="service-arrow">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Float Image Element for Hover Effect -->
+        <div id="service-hover-image" class="service-hover-image">
+          <img src="" alt="Service preview">
+        </div>
+      </section>
+
+
+      <!-- SECTION 6: CLIENTS -->
+      <section class="clients-section">
+        <div class="section-header centered-header">
+          <span class="section-label">PARTNERS & COLLABORATORS</span>
+        </div>
+        
+        <!-- Pure CSS Endless Marquee -->
+        <div class="marquee-container" id="clients-marquee">
+          <div class="marquee-track">
+            <!-- Set 1 -->
+            <div class="marquee-item">NETFLIX</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">HBO MAX</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">MARVEL STUDIO</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">APPLE TV+</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">UNIVERSAL</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">PARAMOUNT</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">DISNEY+</div>
+            <div class="marquee-item">&bull;</div>
+            <!-- Duplicate for Infinite Loop -->
+            <div class="marquee-item">NETFLIX</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">HBO MAX</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">MARVEL STUDIO</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">APPLE TV+</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">UNIVERSAL</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">PARAMOUNT</div>
+            <div class="marquee-item">&bull;</div>
+            <div class="marquee-item">DISNEY+</div>
+            <div class="marquee-item">&bull;</div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 7: STATISTICS -->
+      <section class="stats-section">
+        <div class="stats-grid">
+          <!-- Stat 1 -->
+          <div class="stat-card">
+            <h3 class="stat-number"><span class="counter" data-target="500">0</span>+</h3>
+            <p class="stat-label">Projects Delivered</p>
+          </div>
+          <!-- Stat 2 -->
+          <div class="stat-card">
+            <h3 class="stat-number"><span class="counter" data-target="100">0</span>+</h3>
+            <p class="stat-label">Clients Served</p>
+          </div>
+          <!-- Stat 3 -->
+          <div class="stat-card">
+            <h3 class="stat-number"><span class="counter" data-target="10">0</span>+</h3>
+            <p class="stat-label">Years Experience</p>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 8: TESTIMONIAL -->
+      <section class="testimonial-section">
+        <div class="testimonial-container">
+          <span class="quote-mark">&#8220;</span>
+          <p class="testimonial-quote">
+            JVD Films didn't just execute our vision—they elevated it to a cinematic masterpiece that redefined our brand presence. Their VFX detail and editorial rhythm are truly world-class.
+          </p>
+          <div class="testimonial-author">
+            <span class="author-name">David Thorne</span>
+            <span class="author-title">Executive Creative Director, Netflix Originals</span>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- SECTION 9: FINAL CTA & CONTACT -->
+      <section id="contact" class="final-cta-section">
+        <div class="cta-bg-container">
+          <video class="cta-bg-video" autoplay loop muted playsinline>
+            <source src="/videos/8089527-uhd_4096_2160_25fps.mp4" type="video/mp4">
+          </video>
+          <div class="cta-overlay"></div>
+        </div>
+
+        <div class="cta-container">
+          <h2 class="cta-title">
+            <span>LET'S CREATE</span>
+            <span class="accent-text">SOMETHING EXTRAORDINARY.</span>
+          </h2>
+          <a href="mailto:create@jvdfilms.com" class="cta-button primary-cta large-cta" id="final-create-project-cta">
+            <span>START YOUR PROJECT</span>
+            <span class="btn-ripple"></span>
+          </a>
+
+          <!-- Minimal contact / footer grid inside CTA -->
+          <div class="footer-grid">
+            <div class="footer-col">
+              <h4>INQUIRIES</h4>
+              <p><a href="mailto:create@jvdfilms.com" class="hover-underline">create@jvdfilms.com</a></p>
+              <p><a href="tel:+13105550199" class="hover-underline">+1 (310) 555-0199</a></p>
+            </div>
+            <div class="footer-col">
+              <h4>STUDIOS</h4>
+              <p>Los Angeles, CA &bull; Vancouver, BC</p>
+              <p>Mumbai, MH</p>
+            </div>
+            <div class="footer-col">
+              <h4>FOLLOW</h4>
+              <div class="footer-socials">
+                <a href="#" class="hover-underline">Vimeo</a>
+                <a href="#" class="hover-underline">Instagram</a>
+                <a href="#" class="hover-underline">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="footer-bottom">
+            <span class="copyright">&copy; 2026 JVD FILMS. ALL RIGHTS RESERVED.</span>
+            <a href="#hero" class="back-to-top hover-underline">BACK TO TOP &uarr;</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- GSAP and Lenis CDNs -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+
+  <!-- Main Interaction Scripts -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
